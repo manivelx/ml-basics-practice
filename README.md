@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="ML Basics Practice — PYTHON DATA TOOLS · CLASSICAL MACHINE LEARNING" width="100%" />
+  <img src="./readme-banner.svg" alt="ML Basics Practice — DATA PREPARATION · CLASSICAL MODELS · MODEL EVALUATION" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&labelColor=8B5CF6" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-171717?style=for-the-badge&labelColor=8B5CF6" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-171717?style=for-the-badge&labelColor=8B5CF6" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit-learn-171717?style=for-the-badge&labelColor=8B5CF6" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy_Arrays-8B5CF6?style=for-the-badge&labelColor=171717" alt="NumPy Arrays" />
+  <img src="https://img.shields.io/badge/Pandas_DataFrames-22D3EE?style=for-the-badge&labelColor=171717" alt="Pandas DataFrames" />
+  <img src="https://img.shields.io/badge/scikit-learn-F59E0B?style=for-the-badge&labelColor=171717" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Cross-Validation-A78BFA?style=for-the-badge&labelColor=171717" alt="Cross-Validation" />
+  <img src="https://img.shields.io/badge/K-Means_%26_k-NN-34D399?style=for-the-badge&labelColor=171717" alt="K-Means &amp; k-NN" />
 </p>
 
 <p align="center">
