@@ -1,14 +1,12 @@
-<h1 align="center">ML Basics Practice</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=900&lines=PYTHON%20%20%C2%B7%20%20NUMPY%20%20%C2%B7%20%20PANDAS%20%20%C2%B7%20%20SCIKIT-LEARN" alt="PYTHON, NUMPY, PANDAS, SCIKIT-LEARN" />
+  <img src="./readme-banner.svg" alt="ML Basics Practice — PYTHON DATA TOOLS · CLASSICAL MACHINE LEARNING" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-171717?style=for-the-badge&labelColor=8B5CF6" alt="PYTHON" />
-  <img src="https://img.shields.io/badge/NUMPY-171717?style=for-the-badge&labelColor=8B5CF6" alt="NUMPY" />
-  <img src="https://img.shields.io/badge/PANDAS-171717?style=for-the-badge&labelColor=8B5CF6" alt="PANDAS" />
-  <img src="https://img.shields.io/badge/SCIKIT-LEARN-171717?style=for-the-badge&labelColor=8B5CF6" alt="SCIKIT LEARN" />
+  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&labelColor=8B5CF6" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-171717?style=for-the-badge&labelColor=8B5CF6" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-171717?style=for-the-badge&labelColor=8B5CF6" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit-learn-171717?style=for-the-badge&labelColor=8B5CF6" alt="scikit-learn" />
 </p>
 
 <p align="center">
