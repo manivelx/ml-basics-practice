@@ -1,10 +1,14 @@
-<p align="center"><img src="./logo.svg" width="76" alt="Machine-learning feature graph mark" /></p>
+<p><img src="./logo.svg" width="48" alt="From Data to Models symbol" /></p>
+<h1>From Data to Models</h1>
+<p><strong>A practical path through classical machine learning.</strong></p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=171717" alt="Python" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&labelColor=171717" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&labelColor=171717" alt="Pandas" />
+<img src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat-square&labelColor=171717" alt="scikit-learn" />
+</p>
 
-<h1 align="center">From Data to Models</h1>
-<p align="center"><strong>Small experiments. Core machine-learning ideas. Runnable Python.</strong></p>
-
-A practice lab covering the steps from Python data handling to classical machine-learning models. Each script focuses on one concept, prints useful output and can be run independently.
-
+A practice lab that moves from Python data handling to classical machine-learning models. Each script focuses on one concept and can be run independently.
 ## Explore the lab
 
 | Topic | Start here | Concepts |
