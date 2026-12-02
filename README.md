@@ -1,25 +1,26 @@
-# ∑ Machine Learning — Practice Lab
+<p align="center"><img src="./logo.svg" width="76" alt="Machine-learning feature graph mark" /></p>
 
-Small, runnable experiments for learning the path from Python data handling to classical machine-learning models.
+<h1 align="center">From Data to Models</h1>
+<p align="center"><strong>Small experiments. Core machine-learning ideas. Runnable Python.</strong></p>
 
-The scripts are deliberately compact. Each one focuses on a concept, prints useful output, and can be rerun independently.
+A practice lab covering the steps from Python data handling to classical machine-learning models. Each script focuses on one concept, prints useful output and can be run independently.
 
-## Learning map
+## Explore the lab
 
-| Area | Examples |
-|---|---|
-| Python foundations | `python-basics/basics.py`, lists, functions and comprehensions |
-| Numerical data | `numpy_basics.py` — arrays, statistics and reshaping |
-| Tabular data | `pandas_basics.py` — DataFrames, filtering and derived columns |
-| Visualisation | `matplotlib_practice.py` — line and scatter plots |
-| Regression | `linear_regression.py`, `logistic_regression.py` |
-| Classification | `models/knn_iris.py`, `models/decision_tree_wine.py` |
-| Clustering | `models/kmeans_blobs.py` |
-| Model comparison | `models/model_comparison.py` |
+| Topic | Start here | Concepts |
+|---|---|---|
+| Python foundations | `python-basics/basics.py` | Variables, functions, lists and comprehensions |
+| Numerical data | `numpy_basics.py` | Arrays, statistics and reshaping |
+| Tabular data | `pandas_basics.py` | DataFrames, filtering and derived columns |
+| Visualisation | `matplotlib_practice.py` | Line and scatter plots |
+| Regression | `linear_regression.py`, `logistic_regression.py` | Fitting and prediction |
+| Classification | `models/knn_iris.py`, `models/decision_tree_wine.py` | k-NN and decision trees |
+| Clustering | `models/kmeans_blobs.py` | Unsupervised grouping |
+| Model comparison | `models/model_comparison.py` | Compare estimators consistently |
 
-## Environment
+## Set up
 
-Python with the packages in `requirements.txt` is sufficient.
+Python and the packages listed in `requirements.txt` are sufficient.
 
 ```bash
 python -m venv .venv
@@ -39,20 +40,20 @@ python models/model_comparison.py
 pytest
 ```
 
-The scikit-learn examples use bundled toy datasets; they do not require a separate dataset download.
+The scikit-learn examples use bundled toy datasets; no separate dataset download is required.
 
-## Concepts practised
+## Habits worth learning
 
-- Keep the test set separate from preprocessing and model fitting.
+- Keep test data separate from preprocessing and model fitting.
 - Put scaling and encoding inside a `Pipeline`.
-- Choose hyperparameters with cross-validation rather than guessing.
+- Select hyperparameters with cross-validation rather than guessing.
 - Compare estimators using the same folds and metrics.
 
-## Repository guide
+## Inside the repository
 
-- `models/` contains the focused model examples.
-- `python-basics/` contains introductory Python exercises.
-- `tests/` checks the reusable basics functions.
-- `requirements.txt` lists runtime dependencies.
+- `python-basics/` — introductory Python exercises.
+- `models/` — focused machine-learning examples.
+- `tests/` — tests for reusable basics functions.
+- `requirements.txt` — Python dependencies.
 
-This is a learning repository, not a benchmark claiming general model performance. A natural next step is to compare these small examples with the more complete [loan approval project](https://github.com/manivelx/loan-approval-prediction).
+This is a learning repository, not a benchmark claiming general model performance. For a more complete tabular classification exercise, see [Loan Approval Prediction](https://github.com/manivelx/loan-approval-prediction).
