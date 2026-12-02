@@ -17,7 +17,6 @@
 ---
 
 <h2 align="center">• layout •</h2>
-<hr />
 
 | Path | What it covers |
 |---|---|
@@ -35,7 +34,6 @@
 | `models/model_comparison.py` | Four classifiers compared with 5-fold cross-validation |
 
 <h2 align="center">• setup •</h2>
-<hr />
 
 ```bash
 python -m venv .venv
@@ -44,7 +42,6 @@ pip install -r requirements.txt
 ```
 
 <h2 align="center">• run •</h2>
-<hr />
 
 ```bash
 python models/knn_iris.py
@@ -58,7 +55,6 @@ pytest
 The `models/` scripts use datasets that ship with scikit-learn, so no download is needed.
 
 <h2 align="center">• what i practised •</h2>
-<hr />
 
 - Splitting data into train and test sets and keeping the test set unseen
 - Putting scaling inside a `Pipeline` so it never sees test data
@@ -66,7 +62,6 @@ The `models/` scripts use datasets that ship with scikit-learn, so no download i
 - Comparing models fairly with the same folds
 
 <h2 align="center">• next •</h2>
-<hr />
 
 - A neural network example with scikit-learn's `MLPClassifier`
 - Feature engineering on a real tabular dataset
