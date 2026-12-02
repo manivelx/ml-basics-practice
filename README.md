@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="96" height="96" alt="Machine learning model graph" />
+  <img src="./logo.svg" width="100%" alt="From Data to Models project banner" />
 </p>
 <h1 align="center">From Data to Models</h1>
 <p align="center"><strong>A practical path through classical machine learning.</strong></p>
