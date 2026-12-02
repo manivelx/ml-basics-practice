@@ -1,11 +1,11 @@
-<p><img src="./logo.svg" width="48" alt="From Data to Models symbol" /></p>
+<p><img src="./logo.svg" width="64" alt="From Data to Models symbol" /></p>
 <h1>From Data to Models</h1>
 <p><strong>A practical path through classical machine learning.</strong></p>
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=171717" alt="Python" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&labelColor=171717" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&labelColor=171717" alt="Pandas" />
-<img src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat-square&labelColor=171717" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&labelColor=20232a" alt="Python" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&labelColor=20232a" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&labelColor=20232a" alt="Pandas" />
+<img src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat&labelColor=20232a" alt="scikit-learn" />
 </p>
 
 A practice lab that moves from Python data handling to classical machine-learning models. Each script focuses on one concept and can be run independently.
