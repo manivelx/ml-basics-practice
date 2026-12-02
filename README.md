@@ -1,68 +1,58 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="ML Basics Practice — DATA PREPARATION · CLASSICAL MODELS · MODEL EVALUATION" width="100%" />
-</p>
+# ∑ Machine Learning — Practice Lab
 
-<p align="center"><strong>Small, runnable scripts I wrote while learning Python and machine learning. Each file does one thing and prints its result, so it is easy to read and re-run.</strong></p>
+Small, runnable experiments for learning the path from Python data handling to classical machine-learning models.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LANGUAGE-PYTHON-8B5CF6?style=for-the-badge&labelColor=171717" alt="LANGUAGE: PYTHON" />
-  <img src="https://img.shields.io/badge/LIBRARIES-NUMPY___PANDAS-22D3EE?style=for-the-badge&labelColor=171717" alt="LIBRARIES: NUMPY · PANDAS" />
-  <img src="https://img.shields.io/badge/FOCUS-CLASSICAL_ML-F59E0B?style=for-the-badge&labelColor=171717" alt="FOCUS: CLASSICAL ML" />
-</p>
+The scripts are deliberately compact. Each one focuses on a concept, prints useful output, and can be rerun independently.
 
-<p align="center">
-  <a href="https://github.com/manivelx/ml-basics-practice"><img src="https://img.shields.io/badge/GITHUB-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository" /></a> &nbsp; <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-MANIVELX.GITHUB.IO-EC4899?style=for-the-badge" alt="Portfolio website" /></a> &nbsp; <a href="https://www.linkedin.com/in/mr-manivel-r/"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-</p>
+## Learning map
 
----
-
-<h2 align="center">• layout •</h2>
-
-| Path | What it covers |
+| Area | Examples |
 |---|---|
-| `python-basics/basics.py` | FizzBuzz, palindrome check, word frequency, grading with dicts and functions |
-| `tests/test_basics.py` | `pytest` tests for the functions in `basics.py` |
-| `lists_functions.py`, `list_comprehension.py` | Lists, functions, list comprehensions |
-| `numpy_basics.py` | Arrays, mean, standard deviation, reshaping |
-| `pandas_basics.py` | DataFrames, filtering, new columns |
-| `matplotlib_practice.py` | Scatter and line plot of study hours vs marks |
-| `linear_regression.py` | Linear regression on a tiny study-hours dataset |
-| `logistic_regression.py` | Logistic regression on a pass/fail example |
-| `models/knn_iris.py` | k-NN on Iris, choosing k with cross-validation |
-| `models/decision_tree_wine.py` | Decision tree depth vs over-fitting on the Wine dataset |
-| `models/kmeans_blobs.py` | K-Means with elbow and silhouette score, saves a plot |
-| `models/model_comparison.py` | Four classifiers compared with 5-fold cross-validation |
+| Python foundations | `python-basics/basics.py`, lists, functions and comprehensions |
+| Numerical data | `numpy_basics.py` — arrays, statistics and reshaping |
+| Tabular data | `pandas_basics.py` — DataFrames, filtering and derived columns |
+| Visualisation | `matplotlib_practice.py` — line and scatter plots |
+| Regression | `linear_regression.py`, `logistic_regression.py` |
+| Classification | `models/knn_iris.py`, `models/decision_tree_wine.py` |
+| Clustering | `models/kmeans_blobs.py` |
+| Model comparison | `models/model_comparison.py` |
 
-<h2 align="center">• setup •</h2>
+## Environment
+
+Python with the packages in `requirements.txt` is sufficient.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+source .venv/bin/activate
+# Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-<h2 align="center">• run •</h2>
+## Run an experiment
 
 ```bash
+python python-basics/basics.py
 python models/knn_iris.py
 python models/decision_tree_wine.py
-python models/kmeans_blobs.py       # writes outputs/kmeans_clusters.png
+python models/kmeans_blobs.py
 python models/model_comparison.py
-python python-basics/basics.py
 pytest
 ```
 
-The `models/` scripts use datasets that ship with scikit-learn, so no download is needed.
+The scikit-learn examples use bundled toy datasets; they do not require a separate dataset download.
 
-<h2 align="center">• what i practised •</h2>
+## Concepts practised
 
-- Splitting data into train and test sets and keeping the test set unseen
-- Putting scaling inside a `Pipeline` so it never sees test data
-- Choosing a hyperparameter (k, tree depth) with cross-validation instead of guessing
-- Comparing models fairly with the same folds
+- Keep the test set separate from preprocessing and model fitting.
+- Put scaling and encoding inside a `Pipeline`.
+- Choose hyperparameters with cross-validation rather than guessing.
+- Compare estimators using the same folds and metrics.
 
-<h2 align="center">• next •</h2>
+## Repository guide
 
-- A neural network example with scikit-learn's `MLPClassifier`
-- Feature engineering on a real tabular dataset
-- See [loan-approval-prediction](https://github.com/manivelx/loan-approval-prediction) for a complete small project
+- `models/` contains the focused model examples.
+- `python-basics/` contains introductory Python exercises.
+- `tests/` checks the reusable basics functions.
+- `requirements.txt` lists runtime dependencies.
+
+This is a learning repository, not a benchmark claiming general model performance. A natural next step is to compare these small examples with the more complete [loan approval project](https://github.com/manivelx/loan-approval-prediction).
