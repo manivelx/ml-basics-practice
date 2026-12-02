@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./logo.svg" width="100%" alt="From Data to Models project banner" />
-</p>
 <h1 align="center">From Data to Models</h1>
 <p align="center"><strong>A practical path through classical machine learning.</strong></p>
 <p align="center">
