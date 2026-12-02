@@ -2,23 +2,22 @@
   <img src="./readme-banner.svg" alt="ML Basics Practice — DATA PREPARATION · CLASSICAL MODELS · MODEL EVALUATION" width="100%" />
 </p>
 
+<p align="center"><strong>Small, runnable scripts I wrote while learning Python and machine learning. Each file does one thing and prints its result, so it is easy to read and re-run.</strong></p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/NumPy_Arrays-8B5CF6?style=for-the-badge&labelColor=171717" alt="NumPy Arrays" />
-  <img src="https://img.shields.io/badge/Pandas_DataFrames-22D3EE?style=for-the-badge&labelColor=171717" alt="Pandas DataFrames" />
-  <img src="https://img.shields.io/badge/scikit-learn-F59E0B?style=for-the-badge&labelColor=171717" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Cross-Validation-A78BFA?style=for-the-badge&labelColor=171717" alt="Cross-Validation" />
-  <img src="https://img.shields.io/badge/K-Means_%26_k-NN-34D399?style=for-the-badge&labelColor=171717" alt="K-Means &amp; k-NN" />
+  <img src="https://img.shields.io/badge/LANGUAGE-PYTHON-8B5CF6?style=for-the-badge&labelColor=171717" alt="LANGUAGE: PYTHON" />
+  <img src="https://img.shields.io/badge/LIBRARIES-NUMPY___PANDAS-22D3EE?style=for-the-badge&labelColor=171717" alt="LIBRARIES: NUMPY · PANDAS" />
+  <img src="https://img.shields.io/badge/FOCUS-CLASSICAL_ML-F59E0B?style=for-the-badge&labelColor=171717" alt="FOCUS: CLASSICAL ML" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
+  <a href="https://github.com/manivelx/ml-basics-practice"><img src="https://img.shields.io/badge/GITHUB-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository" /></a> &nbsp; <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-MANIVELX.GITHUB.IO-EC4899?style=for-the-badge" alt="Portfolio website" /></a> &nbsp; <a href="https://www.linkedin.com/in/mr-manivel-r/"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 </p>
 
 ---
 
-Small, runnable scripts I wrote while learning Python and machine learning. Each file does one thing and prints its result, so it is easy to read and re-run.
-
-## Layout
+<h2 align="center">• layout •</h2>
+<hr />
 
 | Path | What it covers |
 |---|---|
@@ -35,7 +34,8 @@ Small, runnable scripts I wrote while learning Python and machine learning. Each
 | `models/kmeans_blobs.py` | K-Means with elbow and silhouette score, saves a plot |
 | `models/model_comparison.py` | Four classifiers compared with 5-fold cross-validation |
 
-## Setup
+<h2 align="center">• setup •</h2>
+<hr />
 
 ```bash
 python -m venv .venv
@@ -43,7 +43,8 @@ source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Run
+<h2 align="center">• run •</h2>
+<hr />
 
 ```bash
 python models/knn_iris.py
@@ -56,14 +57,16 @@ pytest
 
 The `models/` scripts use datasets that ship with scikit-learn, so no download is needed.
 
-## What I practised
+<h2 align="center">• what i practised •</h2>
+<hr />
 
 - Splitting data into train and test sets and keeping the test set unseen
 - Putting scaling inside a `Pipeline` so it never sees test data
 - Choosing a hyperparameter (k, tree depth) with cross-validation instead of guessing
 - Comparing models fairly with the same folds
 
-## Next
+<h2 align="center">• next •</h2>
+<hr />
 
 - A neural network example with scikit-learn's `MLPClassifier`
 - Feature engineering on a real tabular dataset
