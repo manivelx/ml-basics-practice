@@ -1,13 +1,12 @@
 <h1 align="center">From Data to Models</h1>
 <p align="center"><strong>A practical path through classical machine learning.</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&labelColor=20232a&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&labelColor=20232a&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit-learn-F7931E?style=for-the-badge&labelColor=20232a&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&labelColor=20232a" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=flat-square&labelColor=20232a&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&labelColor=20232a&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat-square&labelColor=20232a&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&labelColor=20232a" alt="Matplotlib" />
 </p>
-
 
 A practice lab that moves from Python data handling to classical machine-learning models. Each script focuses on one concept and can be run independently.
 ## Explore the lab
